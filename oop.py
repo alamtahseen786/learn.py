@@ -73,7 +73,7 @@ a.squareroot()
 from random import randint
 class Train:
     
-    def __int__(self,trainNo):
+    def __init__(self,trainNo):
         self.trainNo=trainNo
     def book(self,fro,to):
         print(f"Ticket booked for train number {self.trainNo} from {fro} to {to}")
@@ -82,11 +82,14 @@ class Train:
         print(f"Train no:{self.trainNo} is running on time")
     
     def getFare(self,fro,to):
-        print(f"Ticket booked for train number {self.trainNo} from {fro} to {to} is {randint(250,1000)}")
+        print(f"Ticket booked for train number {self.trainNo} from {fro} to {to} is {randint(250,1000)}\n")
         
         
 t = Train(12399)
 t.book("rampur","delhi") 
 t.getStatus()
-t.getFare("ramput","delhi")   
+t.getFare("rampur","delhi") 
+
+# can you change the self parameter inside a class to something else(say "tahseen").try changing self to "slf" or "haryy" and see the effects.
+ #ans- yes we can change self to slf and self to harry but we don't use it cause it is not a good practiced but the output will be intact   
     
