@@ -15,4 +15,8 @@ while(a!=n):
         guesses +=1 
        
         
-print(f"you have guessed the number,{n} correctly in {guesses} attempt")        
+print(f"you have guessed the number,{n} correctly in {guesses} attempt") 
+
+
+
+       
