@@ -17,6 +17,3 @@ while(a!=n):
         
 print(f"you have guessed the number,{n} correctly in {guesses} attempt") 
 
-
-
-       
